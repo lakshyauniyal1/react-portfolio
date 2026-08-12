@@ -227,11 +227,19 @@ function App() {
               </h3>
 
               <p className="mb-6 text-slate-400">
-                Project description will be added here.
+                Analyzed the Netflix Movies & TV Shows dataset using Python to identify content trends and generate business insights.
+
+                • Cleaned and preprocessed the dataset using Pandas.
+                • Performed Exploratory Data Analysis (EDA).
+                • Created 15+ visualizations using Matplotlib and Seaborn.
+                • Analyzed Movies vs TV Shows, genres, countries, directors, actors, ratings, and release year trends.
+                • Generated summary reports and exported cleaned datasets as CSV files.
+
+                Technologies: Python, Pandas, NumPy, Matplotlib, Seaborn, Git, GitHub
               </p>
 
               <a
-                href="#contact"
+                href="https://github.com/lakshyauniyal1/Netflix-Data-Analysis"
                 className="inline-block rounded-lg bg-blue-600 px-5 py-2 font-medium transition hover:bg-blue-500"
               >
                 View Project
