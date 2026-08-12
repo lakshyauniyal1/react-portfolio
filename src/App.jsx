@@ -290,7 +290,7 @@ function App() {
 
             {/* Email */}
             <a
-              href="mailto:your-email@gmail.com"
+              href="mailto:lakshyauniyal1@gmail.com"
               className="rounded-lg bg-blue-600 px-7 py-3 text-center font-semibold transition hover:bg-blue-500"
             >
               Send Email
@@ -299,7 +299,7 @@ function App() {
 
             {/* LinkedIn */}
             <a
-              href="https://www.linkedin.com"
+              href="https://www.linkedin.com/in/lakshyauniyal1"
               target="_blank"
               rel="noreferrer"
               className="rounded-lg border border-slate-700 px-7 py-3 text-center font-semibold transition hover:border-blue-500 hover:text-blue-400"
@@ -310,7 +310,7 @@ function App() {
 
             {/* GitHub */}
             <a
-              href="https://github.com"
+              href="https://github.com/lakshyauniyal1"
               target="_blank"
               rel="noreferrer"
               className="rounded-lg border border-slate-700 px-7 py-3 text-center font-semibold transition hover:border-blue-500 hover:text-blue-400"
